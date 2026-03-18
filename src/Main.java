@@ -10,5 +10,5 @@ public class Main {
         int wynik = x + y;
         System.out.println(wynik);
     }
-    public int CalculateMax(int[] values){return values[0]+values[1];};
+    public int CalculateMax(int[] values){return values[0]+values[1]+values[2];};
 }
