@@ -11,6 +11,7 @@ public class Main {
         System.out.println(wynik);
     }
 
+
     public int CalculateMax(int[] values){return values[0]+values[1]+values[2];};
 
 
