@@ -8,6 +8,7 @@ public class Main {
         x = 5;
         y = 10;
         int wynik = x + y;
-
+        System.out.println(wynik);
     }
+    public int CalculateMax(int[] values){return values[0]+values[1];};
 }
