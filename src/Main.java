@@ -5,7 +5,9 @@ public class Main {
 
         int x;
         int y;
-
+        x = 5;
+        y = 10;
+        int wynik = x + y;
 
     }
 }
